@@ -8,7 +8,9 @@ Developed by **Arzan Elchidana** | ✉️ aelchi91@gmail.com
 
 ---
 <br>
+
 ## ✨ Key Features
+<br>
 
 * **🔒 100% Local & Secure (Zero Cloud):** Powered by Ollama, ensuring highly sensitive EVTX and CSV log files never leave your machine.
 * **🧠 Hierarchical Data Compression:** Overcomes standard LLM context limits. Intelligently compresses massive log datasets in batches, ensuring zero data loss—from initial access to final exfiltration.
@@ -19,7 +21,10 @@ Developed by **Arzan Elchidana** | ✉️ aelchi91@gmail.com
 
 ---
 <br>
+
+
 ## 🏗️ System Architecture
+<br>
 
 ```mermaid
 graph TD
@@ -35,7 +40,9 @@ graph TD
 ```
 ---
 <br>
-💻 System Requirements
+
+## 💻 System Requirements
+<br>
 This application is optimized for high-performance computing hardware (e.g., Apple Silicon M-Series, Dedicated Nvidia GPUs) to support massive LLM context windows.
 
 * **Memory**: 24GB+ Unified Memory / RAM recommended for bulk log ingestion.
@@ -43,7 +50,8 @@ This application is optimized for high-performance computing hardware (e.g., App
 * **Environment**: Python 3.10+
 ---
 <br>
-🚀 Installation & Setup
+
+## 🚀 Installation & Setup
 1. Clone the repository (Authorized Personnel Only):
 
 ```
@@ -66,7 +74,9 @@ ollama run llama3
 By default, the application UI is locked. Open `AE_Forensic_AI_ChatBot.py` and modify the Authentication Gatekeeper block to use your preferred secure hash or Streamlit `secrets.toml` configuration to grant yourself access.
 ---
 <br>
-🖥️ Usage Guide
+
+## 🖥️ Usage Guide
+<br>
 1. Launch the Application:
 ```
 streamlit run AE_Forensic_AI_ChatBot.py
@@ -80,7 +90,9 @@ streamlit run AE_Forensic_AI_ChatBot.py
 5. Secure Reset: Click "New Analysis" to safely wipe the active vector store from your hard drive, clearing the session memory and resetting the environment for the next case.
 ---
 <br>
-⚖️ License & Intellectual Property
+
+## ⚖️ License & Intellectual Property
+<br>
 Copyright (c) 2026 Arzan Elchidana. All Rights Reserved.
 
 This software and associated documentation files (the "Software") are proprietary and confidential. Unauthorized copying, distribution, modification, public display, or use of this Software, via any medium, is strictly prohibited.
