@@ -77,10 +77,9 @@ By default, the application UI is locked. Open `AE_Forensic_AI_ChatBot.py` and m
 
 ## 🖥️ Usage Guide
 <br>
-1. Launch the Application:
-```
-streamlit run AE_Forensic_AI_ChatBot.py
-```
+
+1. Launch the Application using the provided scripts `AE_Forensic_AI_ChatBot_Launcher.sh` (`Mac`/`Linux`) or  `AE_Forensic_AI_ChatBot_Launcher.bat` (`Windows`).
+
 2. Authenticate & Ingest: Enter your secure authorization key to unlock the UI. Select individual `.csv` / `.evtx` files or select an entire directory for bulk cross-correlation.
 
 3. Analyze: Click "Start Analysis". The pipeline will extract critical events, build the localized temporal vector database (`chromadb_storage`), and generate the comprehensive master report.
