@@ -28,7 +28,7 @@ Developed by **Arzan Elchidana** | ✉️ aelchi91@gmail.com
 
 ```mermaid
 graph TD
-    A[Raw Logs <br> EVTX / CSV] --> B(Pandas Pre-Filter)
+    A[Raw Logs <br> EVTX as CSV] --> B(Pandas Pre-Filter)
     B -->|Extract Event IDs <br> 4624, 1102, 4688, etc.| C{LangChain Chunker}
     C --> D[(Local ChromaDB <br> Vector Store)]
     D --> E(Map-Reduce <br> Triage Prompt)
